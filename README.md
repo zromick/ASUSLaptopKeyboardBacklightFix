@@ -2,7 +2,7 @@
 
 ## In plain English
 
-This was made and tested on an ASUS Vivobook S 16 S5606MA.
+This was made and tested on an ASUS Vivobook S 16 S5606MA, using Muse AI.
 
 Your ASUS laptop keyboard has a light under the keys.
 
