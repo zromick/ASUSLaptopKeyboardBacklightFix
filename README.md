@@ -32,8 +32,8 @@ That is all it does. It does not change anything else.
 
 ## How long does it run?
 
-Each time, it runs for 5 minutes, checking every second that the light is still on. Then it stops. The light stays on after that.
+Each time, it runs for 10 seconds, checking every 0.01 seconds that the light is still on. Then it stops. The light stays on after that.
 
 ## For nerds
 
-Registry values alone do not turn the hardware light on. The fix reapplies ASUS registry settings (timeout about 1 year, battery dimming off, level 131 = max) and calls ASUS ATK WMI `DEVS` device `0x00050021` with level `131` every second for 5 minutes. The installer copies it to `C:\ProgramData\KeyboardBacklight\kbd.ps1` and registers scheduled task `KeyboardBacklightAlwaysOn` as SYSTEM at startup, logon, and wake.
+Registry values alone do not turn the hardware light on. The fix reapplies ASUS registry settings (timeout about 1 year, battery dimming off, level 131 = max) and calls ASUS ATK WMI `DEVS` device `0x00050021` with level `131` every 0.01 seconds for 10 seconds. The installer copies it to `C:\ProgramData\KeyboardBacklight\kbd.ps1` and registers scheduled task `KeyboardBacklightAlwaysOn` as SYSTEM at startup, logon, and wake.
