@@ -1,6 +1,6 @@
 Start-Transcript -Path $env:TEMP/kbd-transcript.log -Force
 New-Item -ItemType Directory -Force C:/ProgramData/KeyboardBacklight | Out-Null
-Copy-Item $PSScriptRoot/KeyboardBacklightFix.ps1 C:/ProgramData/KeyboardBacklight/kbd.ps1 -Force
+Copy-Item $PSScriptRoot/ASUSLaptopKeyboardBacklightFix.ps1 C:/ProgramData/KeyboardBacklight/kbd.ps1 -Force
 $a=New-ScheduledTaskAction -Execute powershell.exe -Argument '-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File C:/ProgramData/KeyboardBacklight/kbd.ps1'
 $t1=New-ScheduledTaskTrigger -AtStartup
 $t2=New-ScheduledTaskTrigger -AtLogOn
