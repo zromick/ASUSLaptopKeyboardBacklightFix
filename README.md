@@ -2,6 +2,8 @@
 
 ## In plain English
 
+This was made and tested on an ASUS Vivobook S 16 S5606MA.
+
 Your ASUS laptop keyboard has a light under the keys.
 
 Normally, that light turns off by itself. It turns off after about a minute, when you restart, and when the battery gets low. Then you have to turn it back on by hand.
